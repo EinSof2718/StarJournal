@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Регистрация — Звёздный журнал</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="page page-no-right">
+            <header>
+                <h1>Звёздный журнал</h1>
+                <p>Создайте профиль, чтобы вести свой дневник наблюдений и получать напоминания о явлениях.</p>
+               
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="observations.html">Наблюдения</a></li>
+                    <li><a href="gear.html">Снаряжение</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <h2>Регистрация</h2>
+                <form>
+                    <div>
+                        <label for="name">Имя</label>
+                        <input id="name" name="name" type="text" required autocomplete="given-name">
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required autocomplete="email">
+                    </div>
+                    <div>
+                        <label for="password">Пароль</label>
+                        <input id="password" name="password" type="password" required minlength="8" autocomplete="new-password">
+                    </div>
+                    <div>
+                        <label for="password2">Повторите пароль</label>
+                        <input id="password2" name="password2" type="password" required minlength="8" autocomplete="new-password">
+                    </div>
+                    
+                    <div>
+                        <button class="btn" type="submit">Зарегистрироваться</button>
+                        <a class="btn" href="index.html">На главную</a>
+                    </div>
+                </form>
+            </main>
+
+            <footer>
+                <p>Звёздный журнал. Учебный проект</p>
+            </footer>
+        </div>
+    </body>
+</html>

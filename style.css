@@ -1,0 +1,316 @@
+/* Общие настройки*/
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    margin: 0;
+}
+
+
+.page {
+    display: grid;
+    gap: 16px;
+    padding: 20px;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "menu"
+        "main"
+        "right"
+        "footer";
+}
+.page-no-right {
+    grid-template-areas:
+        "header"
+        "menu"
+        "main"
+        "footer";
+}
+header { grid-area: header; }
+nav    { grid-area: menu; }
+main   { grid-area: main; }
+aside  { grid-area: right; }
+footer { grid-area: footer; }
+
+a {
+    color: #8ab4f8;
+}
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+header {
+    padding: 20px;
+    background-color: #16213e;
+    border-radius: 8px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    color: #ffffff;
+}
+
+header p {
+    margin: 0;
+    color: #a0a0b0;
+}
+
+header ul {
+    margin: 0;
+    padding: 0;
+}
+
+header li {
+    list-style: none;
+    margin-top: 12px;
+}
+
+header li a{
+    display: inline-block;
+    padding: 6px 16px;
+    background-color: #8ab4f8;
+    color: #1a1a2e;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+header li a:hover {
+    color: #e0eeff;
+}
+
+
+/* Навигация */
+nav {
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0; 
+    list-style: none;
+    flex-direction: column;
+}
+
+nav a {
+    display: block;
+    padding: 10px 16px;
+    background-color: #8ab4f8;
+    border-radius: 6px;
+    border: 1px solid #2a3a5e;
+    color: #1a1a2e;
+}
+
+nav a:hover {
+    background-color: #2a3a5e;
+}
+
+
+/* Основной контент */
+main {
+    margin: 0;
+}
+
+main h2 {
+    margin: 0 0 16px;
+    color: #ffffff;
+    border-bottom: 1px solid #2a3a5e;
+    padding-bottom: 8px;  
+}
+
+.sky {
+    height: 80px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-color: #0f0f1e;
+    border: 1px solid #2a3a5e;
+    background-image:
+        radial-gradient(1px 1px at 10% 30%, #ffffff 50%, transparent 50%),
+        radial-gradient(1px 1px at 25% 70%, #ffffff 50%, transparent 50%),
+        radial-gradient(1.5px 1.5px at 40% 20%, #ffffff 50%, transparent 50%),
+        radial-gradient(1px 1px at 55% 60%, #cfd8ff 50%, transparent 50%),
+        radial-gradient(1px 1px at 70% 35%, #ffffff 50%, transparent 50%),
+        radial-gradient(2px 2px at 85% 75%, #ffffff 50%, transparent 50%),
+        radial-gradient(1px 1px at 92% 25%, #a0a0b0 50%, transparent 50%);
+    background-size: 180px 70px;
+    background-repeat: repeat;   
+}
+
+
+/* Карточки */
+.observations{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+.observation {
+    background-color: #16213e;
+    border-radius: 8px;
+    padding: 16px;
+    border: 1px solid #2a3a5e;
+}
+
+.observation h3 {
+    margin: 0 0 8px;
+    color: #8ab4f8;
+}
+
+.observation p {
+    margin: 0 0 12px;
+}
+
+
+.observation small {
+    color: #a0a0b0;
+    font-style: italic;
+}
+
+aside {
+    padding: 16px;
+    background-color: #16213e;
+    border-radius: 8px;
+}
+
+aside h2 {
+    margin: 0 0 10px;
+    color: #8ab4f8;
+    font-size: 1.1rem;
+}
+
+aside ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+aside li {
+    margin-bottom: 6px;
+}
+
+
+
+/* Регистрация */
+form {
+    max-width: 420px;
+    padding: 20px;
+    background-color: #16213e;
+    border-radius: 8px;
+}
+
+form div {
+    margin-bottom: 8px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    color: #e0e0e0;
+    background-color: #0f0f1e;
+    border: 1px solid #2a3a5e;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #8ab4f8;
+}
+
+.btn {
+    display: block;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #1a1a2e;
+    background-color: #8ab4f8;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+
+
+footer {
+    padding: 16px;
+    text-align: center;
+    color: #a0a0b0;
+    background-color: #16213e;
+    border-radius: 8px;
+}
+
+footer p {
+    margin: 0;
+}
+
+a.btn,
+a.btn:hover {
+    color: #1a1a2e;
+    text-decoration: none;
+}
+
+.gear-list {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* 600–800px: две вертикальные колонки на всю ширину */
+@media (min-width: 600px) and (max-width: 800px) {
+    .page {
+        grid-template-columns: 1fr 2fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "header header"
+            "menu   main"
+            "right  main"
+            "footer footer";
+    }
+    .page-no-right {
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas:
+            "header header"
+            "menu   main"
+            "footer footer";
+    }
+}
+
+/* больше 800px: макет из практики, ширина — 3/4 экрана */
+@media (min-width: 801px) {
+    .page {
+        width: 75%;
+        margin: 0 auto;
+        grid-template-columns: 1fr 3fr 1.5fr;
+        grid-template-areas:
+            "header header header"
+            "menu   main   right"
+            "menu   footer footer";
+    }
+    .page-no-right {
+        grid-template-columns: 1fr 4fr;
+        grid-template-areas:
+            "header header"
+            "menu   main"
+            "menu   footer";
+    }
+}
+
+@media (max-width: 599px) {
+    .page {
+        padding: 12px;
+    }
+}
